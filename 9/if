@@ -18,10 +18,10 @@
 else:
     return 8</code></pre>
  
-if a == 7:
-    return 7
+if a > 5 :
+    return 1
 else:
-    return 8</code></pre>
+    return 4</code></pre>
   <p>Выражение — когда нужен именно выбор значения в одной строке. Инструкция — когда в ветках несколько действий, ранний выход (<code>return</code>/<code>break</code>) или ветка без <code>else</code>.</p>
 
 </body>
