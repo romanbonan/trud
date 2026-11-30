@@ -1,17 +1,6 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <title>if в Python: выражение и инструкция</title>
-  <style>
-    body { font-family: sans-serif; max-width: 760px; margin: 2rem auto; line-height: 1.5; }
-    h2 { border-bottom: 2px solid #333; padding-bottom: .2rem; }
-    table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
-    th, td { border: 1px solid #999; padding: .4rem .6rem; text-align: left; vertical-align: top; }
-    th { background: #eee; }
-    pre { background: #f4f4f4; padding: .8rem; overflow-x: auto; }
-    code { font-family: monospace; }
-  </style>
 </head>
 <body>
 
