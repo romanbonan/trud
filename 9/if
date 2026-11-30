@@ -18,10 +18,6 @@
 else:
     return 8</code></pre>
  
-
-
-
-
 if a == 7:
     return 7
 else:
