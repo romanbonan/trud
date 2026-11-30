@@ -13,10 +13,10 @@
  
   <h2>2. if как инструкция — планировщик следующей команды</h2>
   <p>Форма: <code>if условие: блок</code> / <code>if условие: блок else: блок</code>. Это не выражение — значения не возвращает, а выбирает, какой блок выполнить.</p>
-  <pre><code>if a == 7:
-    return 7
+  <pre><code>if a > 5:
+    return 1
 else:
-    return 8</code></pre>
+    return 4</code></pre>
  
 if a > 5 :
     return 1
